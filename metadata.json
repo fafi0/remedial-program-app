@@ -1,6 +1,0 @@
-{
-  "name": "RemPro - Remedial Program Assistant",
-  "description": "A modern web application for remedial students in Ethiopia, providing structured learning materials, quizzes, and an AI tutor. Access is granted via admin-generated registration codes.",
-  "requestFramePermissions": [],
-  "prompt": ""
-}
